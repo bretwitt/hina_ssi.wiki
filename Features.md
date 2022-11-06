@@ -7,7 +7,7 @@ The following mechanics are expressed
 * Slip-sinkage
 
 Terrain is currently generated as:
-* Sandbox
+* Sandbox (width, height, angle, scale)
 
 Current plans include loading a DEM 
 
