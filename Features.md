@@ -6,3 +6,4 @@ The following mechanics are expressed
 * Deformation
 * Slip-sinkage
 
+The plugin also supports multi-threading for enumerating the triangles on the contact geometries.
