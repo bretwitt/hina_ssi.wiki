@@ -6,4 +6,9 @@ The following mechanics are expressed
 * Deformation
 * Slip-sinkage
 
+Terrain is currently generated as:
+* Sandbox
+
+Current plans include loading a DEM 
+
 The plugin also supports multi-threading for enumerating the triangles on the contact geometries.
