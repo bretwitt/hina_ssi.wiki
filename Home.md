@@ -1,1 +1,1 @@
-Welcome to the hina_ssi wiki!
+Welcome to the TaRO-SCM wiki!
