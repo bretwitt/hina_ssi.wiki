@@ -1,0 +1,8 @@
+TaRO-SCM simulates the elasto-plastic behavior of soil based on the Bekker pressure-sinkage relation. The modified Bekker equation is used across a structured graph to compute the force on a contact geometry and the deformation of the soil. 
+
+The following mechanics are expressed
+* Shear stress (Traction)
+* Normal stress / Vertical Load
+* Deformation
+* Slip-sinkage
+
