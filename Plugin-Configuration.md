@@ -1,6 +1,9 @@
-## World File 
+# World File 
 
 The plugin hooks into Gazebo through any world file
+
+
+## Physics Plugin
 
 The physics plugin goes anywhere in the ```<world>``` tag
 ```
@@ -14,6 +17,12 @@ The physics plugin goes anywhere in the ```<world>``` tag
 	</links>
     </plugin>
 ```
+
+The above is the sandbox configuration. Width & height is based on number of vertices while scale is the distance between each vertex. Angle tilts the sandbox in the y-direction.
+
+You can also add a ```<DEM> FILE </DEM> ``` tag to use a DEM file.
+
+## Visual Plugin
 
 The visual plugin, which is not required for soft-soil physics, also goes anywhere in the ```<world>``` tag
 
