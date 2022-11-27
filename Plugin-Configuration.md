@@ -20,7 +20,7 @@ The physics plugin goes anywhere in the ```<world>``` tag
 
 The above is the sandbox configuration. Width & height is based on number of vertices while scale is the distance between each vertex. Angle tilts the sandbox in the y-direction.
 
-You can also add a ```<DEM> FILE </DEM> ``` tag to use a DEM file.
+You can also add a ```<DEM> FILE </DEM> ``` tag to use a DEM file. We presently do not use the USGS DEM standard and use a comma delimited file to represent DEMs.
 
 ## Visual Plugin
 
