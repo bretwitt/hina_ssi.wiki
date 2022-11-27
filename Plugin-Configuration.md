@@ -7,16 +7,20 @@ The plugin hooks into Gazebo through any world file
 
 The physics plugin goes anywhere in the ```<world>``` tag
 ```
-    <plugin name='hina_physics' filename='libhina_ssi_plugin_physics.so'>
-	<width_x>250</width_x>
-        <width_y>50</width_y>
-        <scale>0.05</scale>
-	<angle>0</angle>
-	<links>
-	    <link>wheel</link>
-	</links>
-    </plugin>
+<plugin name='hina_physics' filename='libhina_ssi_plugin_physics.so'>
+    <width_x>250</width_x>
+    <width_y>50</width_y>
+    <scale>0.05</scale>
+    <angle>0</angle>
+    <links>
+        <link>link1</link>
+        <link>link2</link>
+        <link>link3</link>
+    </links>
+</plugin>
 ```
+### Links
+You must pre-declare the name of each link that can interact with the physics plugin
 
 ### Sandbox
 The above is the sandbox configuration. Width & height is based on number of vertices while scale is the distance between each vertex. Angle tilts the sandbox in the y-direction.
