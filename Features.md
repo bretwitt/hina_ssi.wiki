@@ -8,6 +8,6 @@ The following mechanics are expressed
 
 Terrain is currently generated as:
 * Sandbox (width, height, angle, scale)
-* DEM (No support for vertex interpolation- yet)
+* DEM (GeoTiff)
 
 The plugin also supports multi-threading for enumerating the triangles on the contact geometries.
