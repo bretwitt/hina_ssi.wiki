@@ -19,6 +19,12 @@ The physics plugin goes anywhere in the ```<world>``` tag
         <link>link2</link>
         <link>link3</link>
     </links>
+    <params>
+        <k_phi> 814000 </k_phi>
+        <k_e> 7.8e7 </k_e>
+        <c> 3500 </c>
+        <phi> 0.55 </phi>
+    </params>
 </plugin>
 ```
 ### Links
