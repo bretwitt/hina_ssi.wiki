@@ -36,7 +36,7 @@ You can also add a ```<dem/>``` tag in place of ```<sandbox/>``` to use a DEM.
 </dem>
 ```
 
-We currently support GeoTiffs, specifically with 1 raster band for heightmap values. The built in GeoTransform specifies resolution, only
+We currently support GeoTiffs, specifically with a raster band (Band 1) for heightmap values. The built in GeoTransform specifies resolution, only
 uniform resolutions are supported.
 
 Adding extra bands to specify soil/bedrock masks & soil property classes are planned.
