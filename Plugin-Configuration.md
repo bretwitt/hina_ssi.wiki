@@ -41,6 +41,8 @@ uniform resolutions are supported.
 
 Adding extra bands to specify soil/bedrock masks & soil property classes are planned.
 
+Large scale DEMs are not currently recommended, adaptive LOD and other optimizations for scalable terrain are planned.
+
 ## Visual Plugin
 
 The visual plugin, which is not required for soft-soil physics, also goes anywhere in the ```<world>``` tag
