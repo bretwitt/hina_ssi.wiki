@@ -25,7 +25,7 @@ The physics plugin goes anywhere in the ```<world>``` tag
 You must pre-declare the name of each link that can interact with the physics plugin
 
 ### Sandbox
-The above is the sandbox configuration. Width & height is based on number of vertices while resolution is the (uniform) distance between each vertex. Angle tilts the sandbox in the y-direction.
+The above is the sandbox configuration. Width & height in meters while resolution is the (uniform) distance between each vertex in meters. Angle tilts the sandbox in the y-direction and is in radians.
 
 ### DEM
 You can also add a ```<dem/>``` tag in place of ```<sandbox/>``` to use a DEM. 
