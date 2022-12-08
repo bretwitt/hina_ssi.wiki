@@ -39,7 +39,7 @@ You can also add a ```<dem/>``` tag in place of ```<sandbox/>``` to use a DEM.
 We currently support GeoTiffs, specifically with a raster band (Band 1) for heightmap values. The built in GeoTransform specifies resolution, only
 uniform resolutions are supported.
 
-Adding extra bands to specify soil/bedrock masks & soil property classes are planned.
+Adding extra bands for better representation of terrain is planned. Specifically using Band 2 for a boolean mask of soil/bedrock and Band 3 for specifying integer classes of soil, whose properties would be defined in a configuration file.
 
 Large scale DEMs are not currently recommended, adaptive LOD and other optimizations for scalable terrain are planned.
 
