@@ -8,10 +8,12 @@ The plugin hooks into Gazebo through any world file
 The physics plugin goes anywhere in the ```<world>``` tag
 ```
 <plugin name='hina_physics' filename='libhina_ssi_plugin_physics.so'>
-    <width_x>250</width_x>
-    <width_y>50</width_y>
-    <scale>0.05</scale>
-    <angle>0</angle>
+    <sandbox>
+	<width_x>2</width_x>
+	<width_y>4</width_y>
+	<resolution>0.005</resolution>
+	<angle>0.0</angle>
+    </sandbox>
     <links>
         <link>link1</link>
         <link>link2</link>
@@ -23,10 +25,20 @@ The physics plugin goes anywhere in the ```<world>``` tag
 You must pre-declare the name of each link that can interact with the physics plugin
 
 ### Sandbox
-The above is the sandbox configuration. Width & height is based on number of vertices while scale is the distance between each vertex. Angle tilts the sandbox in the y-direction.
+The above is the sandbox configuration. Width & height is based on number of vertices while resolution is the (uniform) distance between each vertex. Angle tilts the sandbox in the y-direction.
 
 ### DEM
-You can also add a ```<DEM>File Name</DEM>``` tag to use a DEM. We presently do not use the USGS DEM standard and use a comma delimited file to represent DEMs. The first two comma-separated values represent width and height of each vertex. [Example](https://github.com/bretwitt/hina_ssi/blob/master/gz_hina/media/test_dem.csv)
+You can also add a ```<dem/>``` tag in place of ```<sandbox/>``` to use a DEM. 
+```
+<dem>
+    <file>testdem.gtif</file>
+    <upscale_res>0.03</upscale_res> # High resolutions not recommended for DEMs (yet)
+</dem>
+```
+
+We currently support GeoTiffs, specifically with 1 raster band for heightmap values. 
+
+Adding extra bands to specify soil/bedrock masks & soil property classes are planned.
 
 ## Visual Plugin
 
