@@ -8,7 +8,8 @@ The plugin hooks into Gazebo through any world file
 The physics plugin goes anywhere in the ```<world>``` tag
 ```
 <plugin name='hina_physics' filename='libhina_ssi_plugin_physics.so'>
-    <sandbox>
+    <col_threads>12</col_threads>
+    <sandbox> 
 	<width_x>2</width_x>
 	<width_y>4</width_y>
 	<resolution>0.005</resolution>
