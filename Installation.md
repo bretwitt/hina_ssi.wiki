@@ -1,4 +1,12 @@
+
+
 # Building the plugin
+
+### Dependencies
+
+Requires [GDAL](https://gdal.org/) and [libInterpolate](https://github.com/CD3/libInterpolate)
+
+### Build Script
 
 A build script is provided for CMake 3.16 and above
 ```
