@@ -78,6 +78,7 @@ The visual plugin, which is not required for soft-soil physics, also goes anywhe
         <enable_wind>0</enable_wind>
         <kinematic>0</kinematic>
       </link>
+    </model>
 ```
 
 The plugin is embedded into a link out of Gazebo's requirements for visual plugins
