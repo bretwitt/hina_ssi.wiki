@@ -6,6 +6,8 @@
 
 Requires [GDAL](https://gdal.org/) and [libInterpolate](https://github.com/CD3/libInterpolate)
 
+GDAL can be installed through the Conda route, and libInterpolate through their build/installation recommendation
+
 ### Build Script
 
 A build script is provided for CMake 3.16 and above
